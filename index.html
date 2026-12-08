@@ -209,6 +209,9 @@ body.lock{overflow:hidden}
 .pl{gap:10px!important}.pl a.pb{display:inline-flex;align-items:center;gap:8px;padding:8px 15px;border-radius:9px;font-weight:600;font-size:14px;line-height:1.2}.pl a.pb:hover{text-decoration:none;opacity:.9}.pl a.pb.p{background:#fff;color:#0a0a0a}.pl a.pb.s{border:1px solid var(--line);color:var(--ink)}.pl a.pb.s:hover{border-color:#404040}
 .tg,.tg span,.btn,.pl a.pb,.parts4 a,.avail,.pv,.pv *{-webkit-user-select:none;user-select:none}
 .tg span{height:32px;padding:0 10px!important;line-height:1;box-sizing:border-box}.tg img{display:block;transform:translateY(-.25px)}
+.btns .btn{display:inline-flex;align-items:center;justify-content:center;padding-top:11.5px;padding-bottom:10.5px}.btns .btn.ic{padding-top:11px;padding-bottom:11px}.btn.ic svg{transform:translateX(.5px)}.tg span b.tn{font-weight:inherit;position:relative;top:1px}
+
+@media(max-width:820px){.cform input:not(.hp){padding-top:12.5px;padding-bottom:11.5px}}
 </style>
 </head>
 <body>
@@ -404,5 +407,5 @@ fetch('https://pwcpznbqkdlprkkydpnk.supabase.co/rest/v1/homepage_stats?select=*'
 </script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e8430af14ee840d38aef082e2655f7a0"}'></script><!-- End Cloudflare Web Analytics -->
 <script>(function(){var M={'n8n':'n8n','Google Gemini':'googlegemini','HubSpot':'hubspot','Slack':'slack','Supabase':'supabase','React':'react','TypeScript':'typescript','Cloudflare Workers':'cloudflareworkers'};
-document.querySelectorAll('.tg').forEach(function(t){t.innerHTML=t.textContent.split('\u00b7').map(function(x){x=x.trim();var k=M[x];return '<span>'+(k?'<img src="/img/icons/'+k+'.svg" alt="" width="14" height="14">':'')+x+'</span>'}).join('')})})();</script></body>
+document.querySelectorAll('.tg').forEach(function(t){t.innerHTML=t.textContent.split('\u00b7').map(function(x){x=x.trim();var k=M[x];return '<span>'+(k?'<img src="/img/icons/'+k+'.svg" alt="" width="14" height="14">':'')+'<b class="tn">'+x+'</b></span>'}).join('')})})();</script></body>
 </html>
